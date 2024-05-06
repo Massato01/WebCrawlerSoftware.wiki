@@ -1,7 +1,7 @@
 # Biblioteca FEI
 
 - 🏠 [Home](https://github.com/Massato01/WebCrawlerSoftware/wiki)
-- 💪 [Equipe](https://github.com/Massato01/Biblioteca-FEI/wiki/Equipe)
+- 💪 [Equipe]()
 ---
 ### Diagramas
 - 🎆 [Todos os Diagramas]()
