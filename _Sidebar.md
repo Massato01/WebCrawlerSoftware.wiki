@@ -13,5 +13,5 @@
 - 📁 [Diagrama de Componentes]()
 ---
 ### Documentação
-- 🗒️ [Casos de Uso]()
+- 🗒️ [Casos de Uso](https://github.com/Massato01/WebCrawlerSoftware/wiki/Casos-de-Uso)
 - 🗒️ [Requisitos](https://github.com/Massato01/WebCrawlerSoftware/wiki/Requisitos)
