@@ -1,1 +1,5 @@
-fdsfsdafsdfas
+* Armazenar URLs
+
+* Buscar URLs
+
+* Limpar duplicatas
