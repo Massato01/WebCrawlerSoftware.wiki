@@ -13,4 +13,4 @@
 - 📁 [Diagrama de Componentes](https://github.com/Massato01/Biblioteca-FEI/wiki/Diagrama-de-Componentes)
 ---
 ### Documentação
-- 🗒️ [Casos de Uso](https://github.com/Massato01/Biblioteca-FEI/wiki/Diagrama-de-Caso-de-Uso)
+- 🗒️ [Casos de Uso](https://github.com/Massato01/WebCrawlerSoftware/wiki/Casos-de-Uso)
