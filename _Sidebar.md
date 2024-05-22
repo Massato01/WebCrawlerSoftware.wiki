@@ -5,7 +5,7 @@
 ---
 ### Diagramas
 - 🎆 [Todos os Diagramas]()
-- ⚙️ [Diagrama de Casos de Uso]()
+- ⚙️ [Diagrama de Casos de Uso](https://github.com/Massato01/WebCrawlerSoftware/wiki/Diagrama-de-Casos-de-Uso)
 - 🖇️ [Diagrama de Classes](https://github.com/Massato01/WebCrawlerSoftware/wiki/Diagrama-de-Classes)
 - 🧮 [Diagrama de Sequências]()
 - 🧧 [Diagrama de Estados]()
