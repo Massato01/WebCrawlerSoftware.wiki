@@ -26,7 +26,26 @@
 
 ---
 
-| Identificação | UC_02 - Filtragem de URLs |
+| Identificação | UC_02 - Rastrear Página Web |
+|------------|-----------|
+| Função | O sistema rastreia uma página web a partir de um URL |
+| Atores | Administrador |
+| Prioridade | Essencial | 
+| Pré-condição | Existem URLs na fronteira de URL aguardando rastreamento |
+| Pós-condição | A página web é rastreada e processada |
+
+#### Fluxo Principal
+```
+1. A fronteira de URL fornece um URL para o módulo buscador de HTML.
+2. O buscador de HTML solicita ao resolvedor de DNS o endereço IP do URL.
+3. O resolvedor de DNS retorna o endereço IP.
+4. O buscador de HTML baixa o conteúdo da página no endereço IP.
+5. O conteúdo baixado é armazenado no cache.
+```
+
+---
+
+| Identificação | UC_03 - Filtragem de URLs |
 |------------|-----------|
 | Função | Sistema filtra os URLs extraídos |
 | Atores | Administrador |
@@ -53,7 +72,7 @@
 
 ---
 
-| Identificação | UC_03 - Limpar duplicatas |
+| Identificação | UC_04 - Limpar duplicatas |
 |------------|-----------|
 | Função | Verifica se URLs já foram registrados |
 | Atores | Administrador |
@@ -80,7 +99,7 @@
 
 ---
 
-| Identificação | UC_04 - Armazenar URLs |
+| Identificação | UC_05 - Armazenar URLs |
 |------------|-----------|
 | Função | Armazena URLs na fronteira |
 | Atores | Adminsitrador |
@@ -103,7 +122,7 @@
 
 ---
 
-| Identificação | UC_05 -  Buscar URLs |
+| Identificação | UC_06 -  Buscar URLs |
 |------------|-----------|
 | Função | Sistema busca URLs da fronteira de URL |
 | Atores | Adminsitrador |
@@ -129,7 +148,7 @@
 
 ---
 
-| Identificação | UC_06 -  Processar Página Rastreadas |
+| Identificação | UC_07 -  Processar Página Rastreadas |
 |------------|-----------|
 | Função | Sistema processa páginas rastreadas extrai dados e links |
 | Atores | Adminsitrador |
