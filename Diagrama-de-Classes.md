@@ -1,1 +1,2 @@
-![Projeto2_DiagramaClasses drawio](https://github.com/Massato01/WebCrawlerSoftware/assets/106417053/03f22edb-2ea5-4204-acd4-6a69854c4e05)
+
+![diagramadeclasses](https://github.com/Massato01/WebCrawlerSoftware/assets/106417053/013e60d2-d2d1-4240-9934-aec41a4b098a)
