@@ -19,9 +19,11 @@
 ```
 
 #### Fluxo Alternativo
+```
 4a. Sistema não valida os URLs inseridos.
 4b. Sistema notifica o administrador a não validação.
 4c. Retorna ao passo 2. do Fluxo Principal.
+```
 
 ---
 
