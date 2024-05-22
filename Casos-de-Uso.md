@@ -26,6 +26,33 @@
 
 ---
 
+| Identificação | UC_02 - Filtragem de URLs |
+|------------|-----------|
+| Função | Sistema filtra os URLs extraídos |
+| Atores | Administrador |
+| Prioridade | Essencial | 
+| Pré-condição | URLs extraídos de uma página rastreada estão disponíveis para filtragem |
+| Pós-condição | A lista de URLs é filtrada de acordo com a filtragem predefinição |
+
+#### Fluxo Principal
+```
+1. Módulo de filtragem solicita a lista de URLs extraídos.
+2. Módulo de filtragem recebe a lista de URLs extraídos.
+3. Sistema aplica regras de filtragem pré-definidas, como prefixo ou nome de domínio.
+4. Sistema descarta os URL que não correspondem à filtragem.
+5. A lista de URLs já filtrados é passada para o módulo de deduplicação de URL.
+```
+
+#### Fluxo Alternativo
+```
+3a. Sistema encontra um erro nas regras de filtragem.
+3b. Sistema notifica o administrador sobre o erro de filtragem.
+3c. Administrador corrige as regras de filtragem.
+3d. Retorna ao passo 3. do Fluxo Principal.
+```
+
+---
+
 | Identificação | UC_03 - Limpar duplicatas |
 |------------|-----------|
 | Função | Verifica se URLs já foram registrados |
