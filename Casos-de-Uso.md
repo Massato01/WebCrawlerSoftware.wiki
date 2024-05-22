@@ -2,40 +2,8 @@
 
 * Buscar URLs
 
-* Limpar duplicatas
-
 ---
 
-| Identificação | UC_01 - Armazenar URLs |
-|------------|-----------|
-| Função | Solicita um ou mais livros na biblioteca |
-| Atores | Bibliotecária e Aluna |
-| Prioridade | Essencial |
-| Pré-condição | O usuário deve estar cadastrado no sistema da biblioteca |
-| Pós-condição | Sistema guarda informações sobre o empréstimo |
-
-#### Fluxo Principal
-
-```
-1. Aluna faz a autenticação.
-2. Aluna busca pelo livro desejado no catálogo da biblioteca.
-3. Aluna localiza o livro na prateleira.
-4. Aluna leva o livro até a recepção.
-5. Bibliotecária registra o empréstimo do livro no sistema e informa o prazo de devolução.
-```
-
-#### Fluxo Alternativo
-
-```
-1. Aluna não encontra o livro desejado no catálogo da biblioteca.
-2. Aluna busca por outro livro.
-3. Aluna localiza o livro na prateleira.
-4. Aluna leva o livro até a recepção.
-5. Aluna faz a autenticação.
-6. Bibliotecária registra o empréstimo do livro no sistema e informa o prazo de devolução.
-```
-
----
 | Identificação | UC_02 -  Buscar URLs |
 |------------|-----------|
 | Função | Cadastrar o aluno caso necessário |
@@ -80,4 +48,35 @@
 3. Módulo compara cada URL da lista com os URLs já registrados.
 4. Módulo remove URLs já registrados.
 5. URLs não duplicados são adicionados à fronteira de URL.
+```
+
+---
+
+| Identificação | UC_04 - Armazenar URLs |
+|------------|-----------|
+| Função | Armazena URLs na fronteira |
+| Atores | Bibliotecária e Aluna |
+| Prioridade | Essencial |
+| Pré-condição | URLs  |
+| Pós-condição | Sistema guarda informações sobre o empréstimo |
+
+#### Fluxo Principal
+
+```
+1. Aluna faz a autenticação.
+2. Aluna busca pelo livro desejado no catálogo da biblioteca.
+3. Aluna localiza o livro na prateleira.
+4. Aluna leva o livro até a recepção.
+5. Bibliotecária registra o empréstimo do livro no sistema e informa o prazo de devolução.
+```
+
+#### Fluxo Alternativo
+
+```
+1. Aluna não encontra o livro desejado no catálogo da biblioteca.
+2. Aluna busca por outro livro.
+3. Aluna localiza o livro na prateleira.
+4. Aluna leva o livro até a recepção.
+5. Aluna faz a autenticação.
+6. Bibliotecária registra o empréstimo do livro no sistema e informa o prazo de devolução.
 ```
