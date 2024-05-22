@@ -1,7 +1,7 @@
 * ### Cliente
-![estadosUser](https://github.com/Massato01/WebCrawlerSoftware/assets/106417053/8becf7df-cf89-4013-bc3a-ce395fdc3106)
+![estadosCliente](https://github.com/Massato01/WebCrawlerSoftware/assets/106417053/e6015900-6ca5-4033-90bd-f2467b11a0a9)
 * ### Armazenamento
-![estadosArmaze](https://github.com/Massato01/WebCrawlerSoftware/assets/106417053/556c5d4f-f0cd-4edd-9eca-0c8dd4668eb3)
+![estadosArmazena](https://github.com/Massato01/WebCrawlerSoftware/assets/106417053/15013af1-ef3a-4909-ba85-35f68df9883c)
 * ### DNS
 ![estadosDNS](https://github.com/Massato01/WebCrawlerSoftware/assets/106417053/0b294465-25b3-415a-9adb-67fafbaf6a3c)
 * ### Cache
