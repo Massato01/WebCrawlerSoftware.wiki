@@ -9,7 +9,6 @@
 | Pós-condição | URLs iniciais são adicionados |
 
 #### Fluxo Principal
-
 ```
 1. Administrador acessa o sistema.
 2. Sistema solicita lista de URLs iniciais.
@@ -36,13 +35,20 @@
 | Pós-condição | Apenas URLs não duplicados são mantidos na lista |
 
 #### Fluxo Principal
-
 ```
 1. Módulo de duplicação de URL solicita a lista de URLs filtrados.
 2. Módulo de duplicação de URL recebe a lista de URLs filtrados.
 3. Módulo de duplicação compara cada URL da lista com os URLs já registrados.
 4. Módulo de duplicação remove URLs já registrados.
 5. URLs não duplicados são adicionados à fronteira de URL.
+```
+
+#### Fluxo Alternativo
+```
+3a. Módulo de duplicação encontra um erro ao acessar lista de URLs registrados.
+3b. Sistema notifica o administrador sobre o erro.
+3c. Administrador corrige o problema com a lista de URLs já registrados.
+3d. Retorna ao passo 3. do Fluxo Principal.
 ```
 
 ---
@@ -56,12 +62,17 @@
 | Pós-condição |  URLs são armazenados na fronteira de URL |
 
 #### Fluxo Principal
-
 ```
 1. URLs únicos são enviados para a fronteira de URL.
 2. Fronteira recebe os URL únicos.
 3. O sistema armazena os URLs na fronteira de URL.
 ```
+
+2a. Fronteira de URL não está disponível.
+2b. Sistema notifica o administrador sobre a indisponibilidade.
+2c. Administrador resolve o problema de disponibilidade da fronteira.
+2d. URLs únicos são reenviados para a fronteira de URL.
+2e. Retorna ao passo 2. do Fluxo Principal.
 
 ---
 
@@ -74,10 +85,17 @@
 | Pós-condição | URL é enviado ao buscador de HTML |
 
 #### Fluxo Principal
-
 ```
 1. Módulo buscador de HTML solicita um URL da fronteira de URL.
-2. Fronteira de URL aplica suas políticas de priorização para selecionar o próximo URL.
+2. Fronteira de URL seleciona o próximo URL.
 3. Fronteira de URL envia o URL selecionado para o buscador de HTML.
 4. Buscador de HTML recebe o URL e inicia o processo de rastreamento.
+```
+
+#### Fluxo Alternativo
+```
+2a. Não há URLs disponíveis na fronteira de URL.
+2b. Sistema notifica o erro para o administrador.
+2c. Administrador adiciona novos URLs iniciais ou ajusta a seleção de URLs.
+2d. Retorna ao passo 2. do Fluxo Principal.
 ```
