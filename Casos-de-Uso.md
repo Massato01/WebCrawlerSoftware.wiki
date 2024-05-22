@@ -129,7 +129,7 @@
 
 ---
 
-| Identificação | UC_06 -  Buscar URLs |
+| Identificação | UC_06 -  Processar Página Rastreadas |
 |------------|-----------|
 | Função | Sistema busca URLs da fronteira de URL |
 | Atores | Adminsitrador |
