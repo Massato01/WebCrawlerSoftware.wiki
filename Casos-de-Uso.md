@@ -2,17 +2,17 @@
 
 | Identificação | UC_01 - Adicionar URLs |
 |------------|-----------|
-| Função | O administrador adiciona uma lista de URLs iniciais ao sistema |
-| Atores | Administrador |
+| Função | O Usuário adiciona uma lista de URLs iniciais ao sistema |
+| Atores | Usuário |
 | Prioridade | Essencial | 
 | Pré-condição | Sistema está ligado e pronto para uso |
 | Pós-condição | URLs iniciais são adicionados |
 
 #### Fluxo Principal
 ```
-1. Administrador acessa o sistema.
+1. Usuário acessa o sistema.
 2. Sistema solicita lista de URLs iniciais.
-3. Administrador insere a lista de URLs iniciais.
+3. Usuário insere a lista de URLs iniciais.
 4. Sistema valida os URLs inseridos.
 5. URLs validados são adicionados à fronteira de URL.
 ```
@@ -20,7 +20,7 @@
 #### Fluxo Alternativo
 ```
 4a. Sistema não valida os URLs inseridos.
-4b. Sistema notifica o administrador a não validação.
+4b. Sistema notifica o Usuário a não validação.
 4c. Retorna ao passo 2. do Fluxo Principal.
 ```
 
@@ -29,7 +29,7 @@
 | Identificação | UC_02 - Rastrear Página Web |
 |------------|-----------|
 | Função | O sistema rastreia uma página web a partir de um URL |
-| Atores | Administrador |
+| Atores | Usuário |
 | Prioridade | Essencial | 
 | Pré-condição | Existem URLs na fronteira de URL aguardando rastreamento |
 | Pós-condição | A página web é rastreada e processada |
@@ -48,7 +48,7 @@
 | Identificação | UC_03 - Filtragem de URLs |
 |------------|-----------|
 | Função | Sistema filtra os URLs extraídos |
-| Atores | Administrador |
+| Atores | Usuário |
 | Prioridade | Essencial | 
 | Pré-condição | URLs extraídos de uma página rastreada estão disponíveis para filtragem |
 | Pós-condição | A lista de URLs é filtrada de acordo com a filtragem predefinição |
@@ -65,8 +65,8 @@
 #### Fluxo Alternativo
 ```
 3a. Sistema encontra um erro nas regras de filtragem.
-3b. Sistema notifica o administrador sobre o erro de filtragem.
-3c. Administrador corrige as regras de filtragem.
+3b. Sistema notifica o Usuário sobre o erro de filtragem.
+3c. Usuário corrige as regras de filtragem.
 3d. Retorna ao passo 3. do Fluxo Principal.
 ```
 
@@ -75,7 +75,7 @@
 | Identificação | UC_04 - Limpar duplicatas |
 |------------|-----------|
 | Função | Verifica se URLs já foram registrados |
-| Atores | Administrador |
+| Atores | Usuário |
 | Prioridade | Não Essencial | 
 | Pré-condição | Ter URLs já filtrados |
 | Pós-condição | Apenas URLs não duplicados são mantidos na lista |
@@ -92,8 +92,8 @@
 #### Fluxo Alternativo
 ```
 3a. Módulo de duplicação encontra um erro ao acessar lista de URLs registrados.
-3b. Sistema notifica o administrador sobre o erro.
-3c. Administrador corrige o problema com a lista de URLs já registrados.
+3b. Sistema notifica o Usuário sobre o erro.
+3c. Usuário corrige o problema com a lista de URLs já registrados.
 3d. Retorna ao passo 3. do Fluxo Principal.
 ```
 
@@ -115,8 +115,8 @@
 ```
 
 2a. Fronteira de URL não está disponível.
-2b. Sistema notifica o administrador sobre a indisponibilidade.
-2c. Administrador resolve o problema de disponibilidade da fronteira.
+2b. Sistema notifica o Usuário sobre a indisponibilidade.
+2c. Usuário resolve o problema de disponibilidade da fronteira.
 2d. URLs únicos são reenviados para a fronteira de URL.
 2e. Retorna ao passo 2. do Fluxo Principal.
 
@@ -141,8 +141,8 @@
 #### Fluxo Alternativo
 ```
 2a. Não há URLs disponíveis na fronteira de URL.
-2b. Sistema notifica o erro para o administrador.
-2c. Administrador adiciona novos URLs iniciais ou ajusta a seleção de URLs.
+2b. Sistema notifica o erro para o Usuário.
+2c. Usuário adiciona novos URLs iniciais ou ajusta a seleção de URLs.
 2d. Retorna ao passo 2. do Fluxo Principal.
 ```
 
@@ -170,8 +170,8 @@
 #### Fluxo Alternativo
 ```
 2a. Cache está indisponível ou corrompido.
-2b. Sistema notifica o administrador sobre o problema de cache.
-2c. Administrador corrige o problema de cache.
+2b. Sistema notifica o Usuário sobre o problema de cache.
+2c. Usuário corrige o problema de cache.
 2d. Retorna ao passo 2. do Fluxo Principal.
 ```
 
