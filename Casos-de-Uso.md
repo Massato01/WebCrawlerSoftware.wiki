@@ -102,7 +102,7 @@
 | Identificação | UC_05 - Armazenar URLs |
 |------------|-----------|
 | Função | Armazena URLs na fronteira |
-| Atores | Adminsitrador |
+| Atores | Usuárioinsitrador |
 | Prioridade | Essencial |
 | Pré-condição | URLs já filtrados e deduplicados |
 | Pós-condição |  URLs são armazenados na fronteira de URL |
@@ -125,7 +125,7 @@
 | Identificação | UC_06 -  Buscar URLs |
 |------------|-----------|
 | Função | Sistema busca URLs da fronteira de URL |
-| Atores | Adminsitrador |
+| Atores | Usuárioinsitrador |
 | Prioridade | Essencial |
 | Pré-condição | Fronteira de URL contém URLs a serem rastreados |
 | Pós-condição | URL é enviado ao buscador de HTML |
@@ -151,7 +151,7 @@
 | Identificação | UC_07 -  Processar Página Rastreadas |
 |------------|-----------|
 | Função | Sistema processa páginas rastreadas extrai dados e links |
-| Atores | Adminsitrador |
+| Atores | Usuárioinsitrador |
 | Prioridade | Essencial |
 | Pré-condição | Páginas foram rastreadas e armazenadas em cache |
 | Pós-condição | Dados e conteúdos extraídos armazenados |
