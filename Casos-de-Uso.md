@@ -14,7 +14,7 @@
 2. Sistema solicita lista de URLs iniciais.
 3. Usuário insere a lista de URLs iniciais.
 4. Sistema valida os URLs inseridos.
-5. URLs validados são adicionados à fronteira de URL.
+5. URLs validados são adicionados ao Storage.
 ```
 
 #### Fluxo Alternativo
@@ -31,15 +31,15 @@
 | Função | O sistema rastreia uma página web a partir de um URL |
 | Atores | Usuário |
 | Prioridade | Essencial | 
-| Pré-condição | Existem URLs na fronteira de URL aguardando rastreamento |
+| Pré-condição | Existem URLs no Storage aguardando rastreamento |
 | Pós-condição | A página web é rastreada e processada |
 
 #### Fluxo Principal
 ```
-1. A fronteira de URL fornece um URL para o módulo buscador de HTML.
-2. O buscador de HTML solicita ao resolvedor de DNS o endereço IP do URL.
+1. Storage de URL fornece um URL para o módulo Fetcher de HTML.
+2. O Fetcher de HTML solicita ao resolvedor de DNS o endereço IP do URL.
 3. O resolvedor de DNS retorna o endereço IP.
-4. O buscador de HTML baixa o conteúdo da página no endereço IP.
+4. O Fetcher de HTML baixa o conteúdo da página no endereço IP.
 5. O conteúdo baixado é armazenado no cache.
 ```
 
@@ -86,7 +86,7 @@
 2. Módulo de duplicação de URL recebe a lista de URLs filtrados.
 3. Módulo de duplicação compara cada URL da lista com os URLs já registrados.
 4. Módulo de duplicação remove URLs já registrados.
-5. URLs não duplicados são adicionados à fronteira de URL.
+5. URLs não duplicados são adicionados à Storage de URL.
 ```
 
 #### Fluxo Alternativo
@@ -101,46 +101,46 @@
 
 | Identificação | UC_05 - Armazenar URLs |
 |------------|-----------|
-| Função | Armazena URLs na fronteira |
+| Função | Armazena URLs na Storage |
 | Atores | Usuárioinsitrador |
 | Prioridade | Essencial |
 | Pré-condição | URLs já filtrados e deduplicados |
-| Pós-condição |  URLs são armazenados na fronteira de URL |
+| Pós-condição |  URLs são armazenados na Storage de URL |
 
 #### Fluxo Principal
 ```
-1. URLs únicos são enviados para a fronteira de URL.
-2. Fronteira recebe os URL únicos.
-3. O sistema armazena os URLs na fronteira de URL.
+1. URLs únicos são enviados para a Storage de URL.
+2. Storage recebe os URL únicos.
+3. O sistema armazena os URLs na Storage de URL.
 ```
 
-2a. Fronteira de URL não está disponível.
+2a. Storage de URL não está disponível.
 2b. Sistema notifica o Usuário sobre a indisponibilidade.
-2c. Usuário resolve o problema de disponibilidade da fronteira.
-2d. URLs únicos são reenviados para a fronteira de URL.
+2c. Usuário resolve o problema de disponibilidade da Storage.
+2d. URLs únicos são reenviados para o Storage.
 2e. Retorna ao passo 2. do Fluxo Principal.
 
 ---
 
 | Identificação | UC_06 -  Buscar URLs |
 |------------|-----------|
-| Função | Sistema busca URLs da fronteira de URL |
+| Função | Sistema busca URLs do Storage |
 | Atores | Usuárioinsitrador |
 | Prioridade | Essencial |
-| Pré-condição | Fronteira de URL contém URLs a serem rastreados |
-| Pós-condição | URL é enviado ao buscador de HTML |
+| Pré-condição | Storage contém URLs a serem rastreados |
+| Pós-condição | URL é enviado ao Fetcher de HTML |
 
 #### Fluxo Principal
 ```
-1. Módulo buscador de HTML solicita um URL da fronteira de URL.
-2. Fronteira de URL seleciona o próximo URL.
-3. Fronteira de URL envia o URL selecionado para o buscador de HTML.
-4. Buscador de HTML recebe o URL e inicia o processo de rastreamento.
+1. Módulo Fetcher de HTML solicita um URL do Storage.
+2. Storage de URL seleciona o próximo URL.
+3. Storage de URL envia o URL selecionado para o Fetcher de HTML.
+4. Fetcher de HTML recebe o URL e inicia o processo de rastreamento.
 ```
 
 #### Fluxo Alternativo
 ```
-2a. Não há URLs disponíveis na fronteira de URL.
+2a. Não há URLs disponíveis no Storage.
 2b. Sistema notifica o erro para o Usuário.
 2c. Usuário adiciona novos URLs iniciais ou ajusta a seleção de URLs.
 2d. Retorna ao passo 2. do Fluxo Principal.
@@ -163,7 +163,7 @@
 3. Sistema extrai dados da página.
 4. Sistema extrai todos os links da página.
 5. Sistema filtra e normaliza os links extraídos.
-6. Links únicos são enviados para a fronteira de URL.
+6. Links únicos são enviados para o Storage.
 7. Dados extraídos são armazenados.
 ```
 
