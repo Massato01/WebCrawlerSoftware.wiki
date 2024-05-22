@@ -1,7 +1,7 @@
 # WebCrawler
 
 - 🏠 [Home](https://github.com/Massato01/WebCrawlerSoftware/wiki)
-- 💪 [Equipe]()
+- 💪 [Equipe](https://github.com/Massato01/WebCrawlerSoftware/wiki/Equipe)
 ---
 ### Diagramas
 - 🎆 [Todos os Diagramas]()
