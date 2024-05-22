@@ -86,7 +86,7 @@
 2. Módulo de duplicação de URL recebe a lista de URLs filtrados.
 3. Módulo de duplicação compara cada URL da lista com os URLs já registrados.
 4. Módulo de duplicação remove URLs já registrados.
-5. URLs não duplicados são adicionados à Storage de URL.
+5. URLs não duplicados são adicionados à Storage.
 ```
 
 #### Fluxo Alternativo
@@ -105,13 +105,13 @@
 | Atores | Usuárioinsitrador |
 | Prioridade | Essencial |
 | Pré-condição | URLs já filtrados e deduplicados |
-| Pós-condição |  URLs são armazenados na Storage de URL |
+| Pós-condição |  URLs são armazenados na Storage |
 
 #### Fluxo Principal
 ```
-1. URLs únicos são enviados para a Storage de URL.
+1. URLs únicos são enviados para a Storage.
 2. Storage recebe os URL únicos.
-3. O sistema armazena os URLs na Storage de URL.
+3. O sistema armazena os URLs na Storage.
 ```
 
 2a. Storage de URL não está disponível.
