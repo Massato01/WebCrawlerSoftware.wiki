@@ -1,5 +1,3 @@
-* ### 
-
 * ### Cliente
 ![estadosUser](https://github.com/Massato01/WebCrawlerSoftware/assets/106417053/8becf7df-cf89-4013-bc3a-ce395fdc3106)
 * ### Armazenamento
