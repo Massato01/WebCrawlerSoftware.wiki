@@ -131,25 +131,28 @@
 
 | Identificação | UC_06 -  Processar Página Rastreadas |
 |------------|-----------|
-| Função | Sistema busca URLs da fronteira de URL |
+| Função | Sistema processa páginas rastreadas extrai dados e links |
 | Atores | Adminsitrador |
 | Prioridade | Essencial |
-| Pré-condição | Fronteira de URL contém URLs a serem rastreados |
-| Pós-condição | URL é enviado ao buscador de HTML |
+| Pré-condição | Páginas foram rastreadas e armazenadas em cache |
+| Pós-condição | Dados e conteúdos extraídos armazenados |
 
 #### Fluxo Principal
 ```
-1. Módulo buscador de HTML solicita um URL da fronteira de URL.
-2. Fronteira de URL seleciona o próximo URL.
-3. Fronteira de URL envia o URL selecionado para o buscador de HTML.
-4. Buscador de HTML recebe o URL e inicia o processo de rastreamento.
+1. Sistema identifica uma página rastreada e armazenada em cache.
+2. Sistema carrega a página do cache.
+3. Sistema extrai dados da página.
+4. Sistema extrai todos os links da página.
+5. Sistema filtra e normaliza os links extraídos.
+6. Links únicos são enviados para a fronteira de URL.
+7. Dados extraídos são armazenados.
 ```
 
 #### Fluxo Alternativo
 ```
-2a. Não há URLs disponíveis na fronteira de URL.
-2b. Sistema notifica o erro para o administrador.
-2c. Administrador adiciona novos URLs iniciais ou ajusta a seleção de URLs.
+2a. Cache está indisponível ou corrompido.
+2b. Sistema notifica o administrador sobre o problema de cache.
+2c. Administrador corrige o problema de cache.
 2d. Retorna ao passo 2. do Fluxo Principal.
 ```
 
