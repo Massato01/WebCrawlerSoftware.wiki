@@ -10,7 +10,7 @@
 - 🧮 [Diagrama de Sequências]()
 - 🧧 [Diagrama de Estados](https://github.com/Massato01/WebCrawlerSoftware/wiki/Diagrama-de-Estados)
 - 🕹 [Diagrama de Atividades](https://github.com/Massato01/WebCrawlerSoftware/wiki/Diagrama-de-Atividades)
-- 📁 [Diagrama de Componentes]()
+- 📁 [Diagrama de Componentes](https://github.com/Massato01/WebCrawlerSoftware/wiki/Diagrama-de-Componentes)
 ---
 ### Documentação
 - 🗒️ [Casos de Uso](https://github.com/Massato01/WebCrawlerSoftware/wiki/Casos-de-Uso)
