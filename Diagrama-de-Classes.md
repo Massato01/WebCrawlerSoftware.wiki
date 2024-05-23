@@ -1,2 +1,2 @@
 
-![diagramadeclasses](https://github.com/Massato01/WebCrawlerSoftware/assets/106417053/013e60d2-d2d1-4240-9934-aec41a4b098a)
+![classes](https://github.com/Massato01/WebCrawlerSoftware/assets/106417053/bb9024df-8db6-48a8-b3d3-dcae3983701c)
