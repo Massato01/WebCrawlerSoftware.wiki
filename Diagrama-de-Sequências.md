@@ -1,5 +1,5 @@
 * ### Adicionar URLs
-![sequenciaAdicionar](https://github.com/Massato01/WebCrawlerSoftware/assets/106417053/01ae0c81-fb59-403f-8ee6-fa66f1f52247)
+![sequenciaArmazena](https://github.com/Massato01/WebCrawlerSoftware/assets/106417053/21ec9f5e-d421-46c7-b836-d0e7c963a148)
 
 * ### Armazenar URLs
 ![sequenciaArmazena](https://github.com/Massato01/WebCrawlerSoftware/assets/106417053/0b8bff54-cb94-4262-9ec3-117769418975)
