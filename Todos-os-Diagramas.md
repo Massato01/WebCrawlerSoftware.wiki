@@ -10,7 +10,7 @@
 * ### Armazenar URLs
 ![sequenciaArmazena](https://github.com/Massato01/WebCrawlerSoftware/assets/106417053/4cd7a442-edb4-4722-936e-d10902dc711a)
 * ### Buscar URLs
-![sequenciaBusca](https://github.com/Massato01/WebCrawlerSoftware/assets/106417053/dd15397c-fee6-4a74-b60b-7b4911b52e22)
+![sequenciaBusca](https://github.com/Massato01/WebCrawlerSoftware/assets/106417053/a71caa70-e55e-4db8-a36b-da7d5114e38e)
 
 ### Diagrama de Estados
 * ### Cliente
