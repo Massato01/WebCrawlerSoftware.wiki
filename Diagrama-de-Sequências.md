@@ -5,5 +5,4 @@
 ![sequenciaArmazena](https://github.com/Massato01/WebCrawlerSoftware/assets/106417053/0b8bff54-cb94-4262-9ec3-117769418975)
 
 * ### Buscar URLs
-![sequenciaBusca](https://github.com/Massato01/WebCrawlerSoftware/assets/106417053/dd15397c-fee6-4a74-b60b-7b4911b52e22)
-
+![sequenciaBusca](https://github.com/Massato01/WebCrawlerSoftware/assets/106417053/e84b7667-7432-4a00-9781-fd24066bc35f)
