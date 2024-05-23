@@ -2,7 +2,7 @@
 ![diagramadecasos](https://github.com/Massato01/WebCrawlerSoftware/assets/106417053/4f911454-95cc-4976-829b-c4cd4fb8756d)
 
 ### Diagrama de Classes
-![diagramadeclasses](https://github.com/Massato01/WebCrawlerSoftware/assets/106417053/013e60d2-d2d1-4240-9934-aec41a4b098a)
+![classes](https://github.com/Massato01/WebCrawlerSoftware/assets/106417053/5feaeb72-a821-489f-b034-87bf1508b483)
 
 ### Diagrama de Sequências
 * ### Adicionar URLs
